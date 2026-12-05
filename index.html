@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kavin | CSE Student &amp; Aspiring Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Kavin, a third-year Computer Science Engineering student building full-stack web apps with Flask, MongoDB and JavaScript.">
+  <meta name="author" content="Kavin">
+  <meta name="theme-color" content="#04060d">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kavin | CSE Student &amp; Aspiring Full Stack Developer">
+  <meta property="og:description" content="Third-year CSE student building full-stack web apps with Flask, MongoDB and JavaScript.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    try { document.documentElement.setAttribute("data-theme", localStorage.getItem("theme") === "light" ? "light" : "dark"); } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Kavin","jobTitle":"Aspiring Full Stack Developer","alumniOf":{"@type":"CollegeOrUniversity","name":"PA College of Engineering and Technology"},"knowsAbout":["Python","Flask","JavaScript","MongoDB","MySQL","Java"]}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="backdrop" aria-hidden="true"><span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span></div>
+
+  <header class="nav" id="top">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#home" aria-label="Home"><span class="brand-mark">K</span><span data-bind="name">Kavin</span></a>
+      <nav id="menu" class="menu" aria-label="Primary">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+        <a href="#projects">Projects</a><a href="#education">Education</a>
+        <a href="#certifications">Certifications</a><a href="#resume">Resume</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to light theme">
+          <span class="ico-moon" data-icon="moon"></span><span class="ico-sun" data-icon="sun"></span>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span data-icon="menu"></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="status"><span class="pulse"></span><span data-bind="availability">Open to internships and collaborations</span></p>
+          <h1>Hi, I'm <span data-bind="name">Kavin</span></h1>
+          <p class="hero-role grad-text" data-bind="role">Aspiring Full Stack Developer</p>
+          <p class="hero-sub"><span data-bind="tagline">CSE Student</span> building web apps from database to browser. Flask, MongoDB and clean interfaces are my daily tools.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">View projects</a>
+            <a class="btn btn-ghost" id="hero-resume" href="resume/Kavin_Resume.pdf" download><span data-icon="download"></span>Download resume</a>
+          </div>
+          <ul class="socials" aria-label="Social links">
+            <li><a data-link="github" target="_blank" rel="noopener" aria-label="GitHub"><span data-icon="github"></span></a></li>
+            <li><a data-link="linkedin" target="_blank" rel="noopener" aria-label="LinkedIn"><span data-icon="linkedin"></span></a></li>
+            <li><a data-link="email" aria-label="Email"><span data-icon="mail"></span></a></li>
+          </ul>
+        </div>
+        <div class="term glass" role="img" aria-label="Terminal window printing Kavin's developer profile">
+          <div class="term-bar"><i></i><i></i><i></i><span>profile.py</span></div>
+          <pre class="term-body" id="terminal"><code></code></pre>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#about" aria-label="Scroll to About"><span></span></a>
+    </section>
+
+    <section id="about" class="section">
+      <div class="wrap">
+        <div class="sec-head"><h2>About me</h2><p>A student who likes shipping things people actually use.</p></div>
+        <div class="about-grid">
+          <div class="glass pad about-text"><div id="about-intro"></div><h3>Interests</h3><ul class="chips" id="about-interests"></ul></div>
+          <aside class="glass pad goals"><h3>Career goals</h3><ul class="goal-list" id="about-goals"></ul></aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="wrap">
+        <div class="sec-head"><h2>Skills</h2><p>The languages, frameworks and databases I build with.</p></div>
+        <div class="skill-grid" id="skill-grid"></div>
+        <ul class="chips tools" id="tools" aria-label="Other tools"></ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="wrap">
+        <div class="sec-head"><h2>Projects</h2><p>Full-stack builds, each solving a specific everyday problem.</p></div>
+        <div class="project-grid" id="project-grid"></div>
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <div class="wrap">
+        <div class="sec-head"><h2>Education</h2><p>Where I'm studying and how I got here.</p></div>
+        <div class="edu-grid">
+          <div class="glass pad edu-main" id="edu-main"></div>
+          <ol class="timeline" id="edu-timeline"></ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications" class="section">
+      <div class="wrap">
+        <div class="sec-head"><h2>Certifications</h2><p>Courses, workshops and achievements.</p></div>
+        <ul class="cert-grid" id="cert-grid"></ul>
+      </div>
+    </section>
+
+    <section id="resume" class="section">
+      <div class="wrap">
+        <div class="glass pad resume">
+          <div class="doc" aria-hidden="true">
+            <div class="doc-head"></div><div class="doc-line w80"></div><div class="doc-line w60"></div>
+            <div class="doc-gap"></div><div class="doc-line w90"></div><div class="doc-line w70"></div><div class="doc-line w85"></div>
+            <div class="doc-gap"></div><div class="doc-line w75"></div><div class="doc-line w50"></div>
+          </div>
+          <div class="resume-copy">
+            <h2>Resume</h2>
+            <p>One page with my education, projects, skills and certifications. Last updated <span id="resume-updated"></span>.</p>
+            <a class="btn btn-primary" id="resume-btn" href="resume/Kavin_Resume.pdf" download><span data-icon="download"></span>Download resume (PDF)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="wrap">
+        <div class="sec-head"><h2>Contact</h2><p>Have an internship, project or question? Send a message.</p></div>
+        <div class="contact-grid">
+          <div class="contact-links" id="contact-links"></div>
+          <form id="contact-form" class="glass pad form" novalidate>
+            <div class="row">
+              <label>Name<input name="name" type="text" autocomplete="name" required maxlength="80"><small class="err" data-for="name"></small></label>
+              <label>Email<input name="email" type="email" autocomplete="email" required maxlength="120"><small class="err" data-for="email"></small></label>
+            </div>
+            <label>Subject<input name="subject" type="text" maxlength="120"></label>
+            <label>Message<textarea name="message" rows="5" required maxlength="2000"></textarea><small class="err" data-for="message"></small></label>
+            <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button class="btn btn-primary" type="submit"><span data-icon="send"></span><span class="btn-label">Send message</span></button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap foot-inner">
+      <p>&copy; <span id="year">2026</span> <span data-bind="name">Kavin</span>. Built with HTML, CSS and JavaScript.</p>
+      <p><button class="link-btn" id="open-admin" type="button">Admin</button> &middot; <a href="#top">Back to top</a></p>
+    </div>
+  </footer>
+
+  <!-- ADMIN PANEL (opens from the footer "Admin" link, or by adding #admin to the address) -->
+  <div class="admin-overlay" id="admin" hidden role="dialog" aria-modal="true" aria-labelledby="admin-title">
+    <div class="admin-panel glass">
+      <header class="admin-top">
+        <h2 id="admin-title">Admin panel</h2>
+        <div class="admin-actions"><button class="mini" id="admin-signout" type="button" hidden>Sign out</button><button class="mini" id="admin-close" type="button">Close</button></div>
+      </header>
+
+      <form id="admin-login" class="form" novalidate>
+        <label>Passcode<input type="password" name="passcode" autocomplete="off" required></label>
+        <p id="login-status" class="form-status bad" role="alert"></p>
+        <button class="btn btn-primary" type="submit">Sign in</button>
+        <p class="muted small-note">The passcode is set in <code>js/config.js</code> (<code>adminPasscode</code>).</p>
+      </form>
+
+      <div id="admin-app" hidden>
+        <div class="tabs" role="tablist">
+          <button class="tab active" role="tab" id="tab-projects" aria-selected="true" type="button">Projects</button>
+          <button class="tab" role="tab" id="tab-messages" aria-selected="false" type="button">Messages <span id="unread" class="badge" hidden></span></button>
+        </div>
+
+        <section id="panel-projects" class="panel-grid" role="tabpanel">
+          <div>
+            <div class="panel-top"><h3>All projects</h3><button class="btn btn-primary" id="new-project" type="button">New project</button></div>
+            <ul id="project-list" class="admin-list"></ul>
+            <div class="admin-actions tools-row">
+              <button class="mini" id="export-projects" type="button">Export JSON</button>
+              <button class="mini" id="import-btn" type="button">Import JSON</button>
+              <button class="mini danger" id="reset-projects" type="button">Reset to defaults</button>
+              <input id="import-file" type="file" accept="application/json,.json" hidden>
+            </div>
+          </div>
+          <form id="project-form" class="form" novalidate>
+            <h3 id="form-title">New project</h3>
+            <input type="hidden" name="id">
+            <label>Title<input name="title" required maxlength="90"></label>
+            <label>Short summary<input name="summary" maxlength="140"></label>
+            <label>Description<textarea name="description" rows="4" maxlength="500"></textarea></label>
+            <label>Technologies (comma separated)<input name="tech" placeholder="Flask, MongoDB, JavaScript"></label>
+            <div class="row">
+              <label>GitHub link<input name="github" type="url" placeholder="https://github.com/..."></label>
+              <label>Live demo link<input name="demo" type="url" placeholder="https://..."></label>
+            </div>
+            <div class="row">
+              <label>Display order<input name="order" type="number" min="1" value="10"></label>
+              <label class="check"><input name="featured" type="checkbox"> Mark as featured</label>
+            </div>
+            <p id="project-status" class="form-status" role="status" aria-live="polite"></p>
+            <div class="admin-actions"><button class="btn btn-primary" type="submit">Save project</button><button class="btn btn-ghost" type="button" id="cancel-edit">Cancel</button></div>
+          </form>
+        </section>
+
+        <section id="panel-messages" role="tabpanel" hidden>
+          <div class="panel-top"><h3>Contact messages</h3><button class="mini" id="export-messages" type="button">Export JSON</button></div>
+          <p class="muted small-note">Messages sent from the contact form are stored in this browser.</p>
+          <ul id="message-list" class="admin-list"></ul>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
